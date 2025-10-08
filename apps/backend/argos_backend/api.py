@@ -17,7 +17,7 @@ app = FastAPI(
     description="Advanced Real-time Generic Object Surveillance API",
     version="0.1.0",
     docs_url="/docs",
-    redoc_url="/redoc"
+    redoc_url="/redoc",
 )
 
 # CORS middleware for frontend communication
@@ -29,10 +29,12 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+
 @app.get("/")
 async def root():
     """Root endpoint"""
     return {"message": "A.R.G.O.S API is running", "version": "0.1.0"}
+
 
 @app.get("/health")
 async def health_check():
@@ -41,12 +43,9 @@ async def health_check():
         "status": "healthy",
         "version": "0.1.0",
         "uptime": time.time(),
-        "services": {
-            "camera": True,
-            "detection": True,
-            "websocket": True
-        }
+        "services": {"camera": True, "detection": True, "websocket": True},
     }
+
 
 @app.get("/api/config")
 async def get_config():
@@ -57,14 +56,16 @@ async def get_config():
         "enablePeople": True,
         "enableObjects": True,
         "confidenceThreshold": 0.5,
-        "trackingEnabled": True
+        "trackingEnabled": True,
     }
+
 
 @app.post("/api/config")
 async def update_config(config: Dict[str, Any]):
     """Update detection configuration"""
     # TODO: Implement configuration updates
     return {"message": "Configuration updated", "config": config}
+
 
 @app.get("/api/stats")
 async def get_stats():
@@ -74,5 +75,5 @@ async def get_stats():
         "fps": 30,
         "detectionsPerSecond": 15,
         "activeDetections": 3,
-        "uptime": time.time()
+        "uptime": time.time(),
     }

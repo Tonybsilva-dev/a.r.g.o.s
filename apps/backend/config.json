@@ -1,0 +1,38 @@
+{
+  "min_confidence": 0.5,
+  "iou_threshold": 0.4,
+  "face_detection_enabled": true,
+  "object_detection_enabled": true,
+  "tracking_enabled": true,
+  "recognition_enabled": false,
+  "camera_resolution": [
+    640,
+    480
+  ],
+  "detection_mode": "fast",
+  "debug_mode": true,
+  "skip_frames": 2,
+  "face_detector_config": {
+    "min_face_size": [
+      30,
+      30
+    ],
+    "scale_factor": 1.1,
+    "min_neighbors": 5
+  },
+  "yolo_detector_config": {
+    "model_path": "models/yolo/yolov4-tiny.weights",
+    "config_path": "models/yolo/yolov4-tiny.cfg",
+    "classes_path": "models/yolo/coco.names",
+    "input_size": [
+      416,
+      416
+    ]
+  },
+  "tracking_config": {
+    "max_disappeared": 30,
+    "max_distance": 50.0,
+    "min_confidence": 0.3,
+    "track_history_size": 10
+  }
+}
