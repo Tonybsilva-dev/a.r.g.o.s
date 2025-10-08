@@ -1,5 +1,5 @@
 {
-  "extends": "@argos/typescript-config/react-library.json",
+  "extends": "@argos/config/tsconfig",
   "compilerOptions": {
     "outDir": "dist",
     "declaration": true,

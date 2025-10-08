@@ -59,6 +59,7 @@ node_modules/
 
 /docs
 /dev-logs
+/development_logs
 
 .env.*
 

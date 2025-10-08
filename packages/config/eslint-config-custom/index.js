@@ -4,6 +4,7 @@ import js from "@eslint/js";
  * Custom ESLint configuration for A.R.G.O.S project
  * Base configuration with project-specific rules
  */
+
 export const argosConfig = [
   js.configs.recommended,
   {

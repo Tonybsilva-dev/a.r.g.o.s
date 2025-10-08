@@ -34,17 +34,24 @@ export interface WebSocketEvent {
   ts: number; // Timestamp
   objects?: DetectedObject[];
   status?: 'running' | 'paused';
+  config?: DetectionConfig;
 }
 
 /**
  * Detection configuration options
  */
 export interface DetectionConfig {
-  enableFaces: boolean;
-  enablePeople: boolean;
-  enableObjects: boolean;
-  confidenceThreshold: number;
-  trackingEnabled: boolean;
+  min_confidence: number;
+  iou_threshold: number;
+  face_detection_enabled: boolean;
+  object_detection_enabled: boolean;
+  tracking_enabled: boolean;
+  recognition_enabled: boolean;
+  camera_resolution: {
+    width: number;
+    height: number;
+  };
+  detectionMode: 'fast' | 'balanced' | 'accurate';
 }
 
 /**
