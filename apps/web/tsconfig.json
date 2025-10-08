@@ -1,5 +1,5 @@
 {
-  "extends": "@argos/typescript-config/nextjs.json",
+  "extends": "@argos/config/tsconfig",
   "compilerOptions": {
     "plugins": [
       {

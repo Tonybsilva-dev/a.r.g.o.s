@@ -1,4 +1,4 @@
-import { config } from "@argos/eslint-config/react-internal";
+import { argosConfig } from "@argos/config/eslint";
 
 /** @type {import("eslint").Linter.Config} */
-export default config;
+export default argosConfig;

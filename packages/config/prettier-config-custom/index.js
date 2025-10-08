@@ -10,14 +10,14 @@ export default {
   printWidth: 80,
   tabWidth: 2,
   useTabs: false,
-  
+
   // Project-specific overrides
   endOfLine: "lf",
   quoteProps: "as-needed",
   bracketSpacing: true,
   bracketSameLine: false,
   arrowParens: "avoid",
-  
+
   // File-specific configurations
   overrides: [
     {

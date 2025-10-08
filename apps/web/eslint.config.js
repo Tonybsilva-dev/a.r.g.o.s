@@ -1,4 +1,4 @@
-import { nextJsConfig } from "@argos/eslint-config/next-js";
+import { argosConfig } from "@argos/config/eslint";
 
 /** @type {import("eslint").Linter.Config[]} */
-export default nextJsConfig;
+export default argosConfig;
