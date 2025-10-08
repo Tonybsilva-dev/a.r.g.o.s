@@ -1,0 +1,21 @@
+{
+  "name": "@argos/config",
+  "version": "0.0.0",
+  "private": true,
+  "exports": {
+    "./eslint": "./eslint-config-custom/index.js",
+    "./tsconfig": "./tsconfig/base.json",
+    "./prettier": "./prettier-config-custom/index.js"
+  },
+  "scripts": {
+    "lint": "eslint . --max-warnings 0"
+  },
+  "devDependencies": {
+    "@argos/eslint-config": "*",
+    "@argos/typescript-config": "*",
+    "@types/node": "^22.15.3",
+    "eslint": "^9.34.0",
+    "prettier": "^3.6.2",
+    "typescript": "5.9.2"
+  }
+}
